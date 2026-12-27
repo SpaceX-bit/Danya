@@ -1,0 +1,12 @@
+[package]
+name = "yellow-launcher"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "yellow-launcher"
+path = "main.rs"
+
+[dependencies]
+eframe = "0.29"
+rfd = "0.15"
